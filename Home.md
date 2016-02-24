@@ -13,4 +13,6 @@ In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down 
 The students involved in the project are:
 
 - Management: Javier Ortiz // Github: /JaviOrtiz
-- Art/Design: Guillermo Pinto // Github: 
+- Art/Design: Guillermo Pinto // Github: /Guille1406
+- QA: Marc López // Github: /MarcLF
+- Code: Daniel López // Github: /Danny0ner and Marc Fabián // Github: /xDragan
