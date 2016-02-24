@@ -16,3 +16,24 @@ The students involved in the project are:
 - Art/Design: **Guillermo Pinto** // Github: /Guille1406
 - QA: **Marc López** // Github: /MarcLF
 - Code: **Daniel López** // Github: /Danny0ner and **Marc Fabián** // Github: /xDragan
+
+
+
+Mecanicas (esquema)
+Controles:
+-Scroll horizontal.
+-Joystick (8 direcciones) x2 (dos jugadores).
+-3 botones x2.
+	-Disparar.
+	-Rodar.
+	-Lanzar granadas.
+Mecanicas:
+-Voltereta normal.
+-Voltereta al estar agachado – voltereta corta.
+-Disparar a las balas de los enemigos suelta puntos.
+-arma principal. Pistola
+-3 powerups:
+	- Granadas. Empiezas con 10 granadas. Coger otra, granadas += 1. 
+                      Disparar a las granadas de los enemigos las hace explotar.
+	- Escopeta. Aumenta daño a estructuras. Más radio. 
+	- Ametralladora. Más cadencia.
