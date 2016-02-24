@@ -18,8 +18,7 @@ The students involved in the project are:
 - Code: **Daniel López** // Github: /Danny0ner and **Marc Fabián** // Github: /xDragan
 
 
-
-Mecanicas (esquema)
+**Mecanicas (esquema)**
 
 Controles:
 
