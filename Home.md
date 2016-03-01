@@ -18,6 +18,25 @@ The students involved in the project are:
 - Code: **Daniel López** // Github: /Danny0ner and **Marc Fabián** // Github: /xDragan
 
 
+**Genre**
+
+Bloodbros is filed within the subgenre Cabal shooter (named for the game "Cabal") found in the shooter genre,in which the player controls an on-screen character that can run and often jump around the screen in addition to being able to aim their gun.
+
+**History**
+
+Bloodbros was produced by Tad Corporation a Japanese company founded in 1988,
+Bloodbros was the forerunner of a very similar game Cabal in mechanical but different in terms of plot and setting.
+Bloodbros was launched in 1990 in platform arcade machine. A few years later his adaptation was planned to SNES but eventually force canceling
+
+![](http://s.emuparadise.org/MAME/cabinets/bloodbroa.png)
+
+##Desing
+
+**Narrative structure**
+
+In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down "the most wanted outlaw in Dodge City," called Big Bad John. 
+
+
 **Mecanicas (esquema)**
 
 Controles:
@@ -53,3 +72,5 @@ Mecanicas:
 
 	- Ametralladora. Más cadencia.
 
+##BUG
+ops! y este juego tenia un BUG cojonudisimo para aumentar el numero de vidas, de vez en cuando aparecian en el escenario unos carromatos con cañones que se podian destruir con TRES disparos, pues bien, si dejabas el carromato a medio destruir (solo dos disparos) no salian enemigos y te podias dedicar a disparar a la VEGETACION DEL FONDO para hacer saltar bonus de puntuacion de 20.000 puntos y arramplar unas cuantas vidas, eso si.. el “aguila de la muerte” iba a por ti DIRECTA Y sIN COMPASION
