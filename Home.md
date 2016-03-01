@@ -37,7 +37,9 @@ Bloodbros was launched in 1990 in platform arcade machine. A few years later his
 In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down "the most wanted outlaw in Dodge City," called Big Bad John. 
 
 
-**Mecanicas (esquema)**
+**Gameplay**
+
+The player's characters are seen from behind. Some screens feature protective walls (which can get damaged and shattered by enemy fire). The players have limitless ammunition for their primary gun, but a limited number of sticks of dynamite, with which they must fend off enemy troops. An enemy gauge at the bottom of the screen depletes as foes are destroyed and certain structural features of the screen (usually the ones that collapse when destroyed, rather than simply shattering) are brought down. At the successful completion of a level by fully depleting the enemy gauge, all the remaining buildings onscreen collapse and the player progresses to the next stage, reprising the amusing "victory dance walk" into the horizon from Cabal. Boss fights, however, start from the beginning if a player dies.
 
 Controles:
 
