@@ -50,7 +50,15 @@ In this photo we can clearly see the planes where enemies move into the level, t
 
 ![](https://i.gyazo.com/572eb881b23eac696f1019e7d94fcab4.png)
 
+In our analysis of levels we will focus on the whole first stage. It has 4 levels, within in the fourth it has a boss. Playing the levels we can see how the player moves to another level to reach his final objective and beat the final boss.
 
+**Level 1-1:**
+
+This first level was made basically for the player to learn most of the mechanics of the game. We can find the basic enemies that only shoot or throw bombs and we can see the destruction of the scenario if we shoot it.
+
+In this three pictures we can see how the scenario changes while we destruct the buildings. All the buildings are destroyed by shooting them 4 times. 
+
+![](https://i.gyazo.com/0ba22228221d06b823cb4261eebeb71f.png)
 
 Controles:
 
