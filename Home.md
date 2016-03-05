@@ -60,6 +60,47 @@ In this three pictures we can see how the scenario changes while we destruct the
 
 ![](https://i.gyazo.com/0ba22228221d06b823cb4261eebeb71f.png)
 
+In this level we can only find dynamite and points as power ups.
+If we shoot the enemies bombs we get bombs, if we kill the wheelbarrows too.
+In the ground we have a can that we can shoot and it will be shooted up, if we keep shooting it before it touches the ground a 1000 points power up will apear and will get to the ground. 
+
+
+The enemies move in planes that are fixed in the screen, according to the background.
+In this two pictures we can see where the enemies can move.
+
+![](https://i.gyazo.com/c82b9a8a323c7b623bdf1530f23b4f93.png)
+
+**Level 1-2:**
+
+In the second level we can start to see a bit of the difficulty of the game. There are spawning more enemies at the same time and they shoot faster than they did in the first level.
+
+Once again we can destroy some of the scenario, and we find new types of enemies.
+
+in this photos we can see the buildings that can be destroyed in this level. The rock that we have in the right side of the screen can also be destroyed, but it can be a cover for our character, so it’s better if it isn’t destroyed.
+
+![](https://i.gyazo.com/ed164f240c651be1a58628298eb2cf1a.png)
+
+While we play the level, some pigs will appear and run as fast as they can running from right to left or from left to right. each time we kill one pig, it will appear a shotgun’s powerup. Also, when we destroy the house on the right of the screen, we will find a man seated down, if we shoot him before he fells in a hole, we will get a 1000 points power up each time we shoot him.
+
+In this two photos we can see the planes where the enemies can move. When we destroy buildings, some planes gets amplified.
+
+![](https://i.gyazo.com/59722c299af5c0d5ab195e1d9db2ddb3.png)
+
+**Level 1-3**
+
+This level gets harder because we have to be more focused on the whole screen. The enemies appears from all the screen sides, and they’re more and faster than they were in the other levels. 
+
+We can destroy a big part of the mountains that we have, eliminating some planes where enemies can appear, but that also make bigger the other planes where the waterfall is.
+
+![](https://i.gyazo.com/0097949235edeff7d49b2c1d14a22083.png)
+
+We only can find two types of powerups in this level. We can find grenades if we kill the wheelbarrows that also appears in the first level and points when we destroy the environment.
+
+In this 2 photos we can see the planes where the enemies can move, and see which disappear with the scenario and which ones gets bigger.
+
+![](https://i.gyazo.com/8caf2c0356d954919e8a846554107850.png)
+
+
 Controles:
 
 -Scroll horizontal.
