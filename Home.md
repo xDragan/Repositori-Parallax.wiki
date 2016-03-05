@@ -41,6 +41,17 @@ In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down 
 
 The player's characters are seen from behind. Some screens feature protective walls (which can get damaged and shattered by enemy fire). The players have limitless ammunition for their primary gun, but a limited number of sticks of dynamite, with which they must fend off enemy troops. An enemy gauge at the bottom of the screen depletes as foes are destroyed and certain structural features of the screen (usually the ones that collapse when destroyed, rather than simply shattering) are brought down. At the successful completion of a level by fully depleting the enemy gauge, all the remaining buildings onscreen collapse and the player progresses to the next stage, reprising the amusing "victory dance walk" into the horizon from Cabal. Boss fights, however, start from the beginning if a player dies.
 
+**Analysis of First Stage levels**
+
+Blood Bros is divided by stages. There are 5 stages and there are 4 levels in every stage. 
+Every level uses different planes where enemies spawn all the time. 
+
+In this photo we can clearly see the planes where enemies move into the level, this level is concretely the third level of the first stage.
+
+![](https://i.gyazo.com/572eb881b23eac696f1019e7d94fcab4.png)
+
+
+
 Controles:
 
 -Scroll horizontal.
@@ -77,4 +88,3 @@ Mecanicas:
 ##BUG
 ops! y este juego tenia un BUG cojonudisimo para aumentar el numero de vidas, de vez en cuando aparecian en el escenario unos carromatos con cañones que se podian destruir con TRES disparos, pues bien, si dejabas el carromato a medio destruir (solo dos disparos) no salian enemigos y te podias dedicar a disparar a la VEGETACION DEL FONDO para hacer saltar bonus de puntuacion de 20.000 puntos y arramplar unas cuantas vidas, eso si.. el “aguila de la muerte” iba a por ti DIRECTA Y sIN COMPASION
 
-![](https://i.gyazo.com/572eb881b23eac696f1019e7d94fcab4.png)
