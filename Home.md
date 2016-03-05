@@ -41,6 +41,16 @@ In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down 
 
 The player's characters are seen from behind. Some screens feature protective walls (which can get damaged and shattered by enemy fire). The players have limitless ammunition for their primary gun, but a limited number of sticks of dynamite, with which they must fend off enemy troops. An enemy gauge at the bottom of the screen depletes as foes are destroyed and certain structural features of the screen (usually the ones that collapse when destroyed, rather than simply shattering) are brought down. At the successful completion of a level by fully depleting the enemy gauge, all the remaining buildings onscreen collapse and the player progresses to the next stage, reprising the amusing "victory dance walk" into the horizon from Cabal. Boss fights, however, start from the beginning if a player dies.
 
+**Original Controls**
+
+One 8-way joystcik and three buttons for each player.
+-Use joystick for player and crosshair control.
+-Use button (A) for firing.
+-Use button (B) for rolling left or right.
+-Use button (C) for throwing dynamite
+
+![](https://i.gyazo.com/046341a75d9b7428192c6189e5669cf1.png)
+
 **Analysis of First Stage levels**
 
 Blood Bros is divided by stages. There are 5 stages and there are 4 levels in every stage. 
@@ -117,38 +127,7 @@ Once again, we leave here a photo where it can be seen the planes where the enem
 
 ![](https://i.gyazo.com/628ebc8fa85c6c949fa6d6846e0dff14.png)
 
-Controles:
 
--Scroll horizontal.
-
--Joystick (8 direcciones) x2 (dos jugadores).
--3 botones x2.
-
-	-Disparar.
-
-	-Rodar.
-
-	-Lanzar granadas.
-
-Mecanicas:
-
--Voltereta normal.
-
--Voltereta al estar agachado – voltereta corta.
-
--Disparar a las balas de los enemigos suelta puntos.
-
--arma principal. Pistola
-
--3 powerups:
-
-	- Granadas. Empiezas con 10 granadas. Coger otra, granadas += 1. 
-
-                      Disparar a las granadas de los enemigos las hace explotar.
-
-	- Escopeta. Aumenta daño a estructuras. Más radio. 
-
-	- Ametralladora. Más cadencia.
 
 ##BUG
 ops! y este juego tenia un BUG cojonudisimo para aumentar el numero de vidas, de vez en cuando aparecian en el escenario unos carromatos con cañones que se podian destruir con TRES disparos, pues bien, si dejabas el carromato a medio destruir (solo dos disparos) no salian enemigos y te podias dedicar a disparar a la VEGETACION DEL FONDO para hacer saltar bonus de puntuacion de 20.000 puntos y arramplar unas cuantas vidas, eso si.. el “aguila de la muerte” iba a por ti DIRECTA Y sIN COMPASION
