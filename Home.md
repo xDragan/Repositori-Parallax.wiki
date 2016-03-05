@@ -100,6 +100,22 @@ In this 2 photos we can see the planes where the enemies can move, and see which
 
 ![](https://i.gyazo.com/8caf2c0356d954919e8a846554107850.png)
 
+**Level 1-4**
+
+This level is the hardest this levels that we’re analysing. In this level we have the first boss fight of the game.
+
+In this level we can’t destroy nothing of the scenario. Also, this levels have all the enemies we’ve seen on the other levels. 
+
+This level starts being easy and gets harder until the boss appear.
+The boss is a train, that starts to run from the back of the screen. It has turrets on his carriages and it also have enemies inside it. When the train arrives where the player is, a lot of enemies starts to appear and shoot all to you. To defeat the boss we have to shoot him in his wheels and kill enemies to destroy it.
+
+![](https://i.gyazo.com/6cf87fec76869ac0bec78b767fbdfe07.png)
+
+In this level we can find all the power ups that we can find in the entire game. When the level starts, an indian will appear from the right and he will go fast through the screen to the left, if we shoot him before he leaves, a machine gun’s  power up will appear. We also can find the pigs that appear in the last level, but now they can leave grenades or shotgun’s power up. If we also kill some enemies, they will leave a 1000 points power up.
+
+Once again, we leave here a photo where it can be seen the planes where the enemies and the boss goes.
+
+![](https://i.gyazo.com/628ebc8fa85c6c949fa6d6846e0dff14.png)
 
 Controles:
 
