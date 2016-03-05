@@ -46,11 +46,8 @@ The player's characters are seen from behind. Some screens feature protective wa
 One 8-way joystcik and three buttons for each player.
 
 -Use joystick for player and crosshair control.
-
 -Use button (A) for firing.
-
 -Use button (B) for rolling left or right.
-
 -Use button (C) for throwing dynamite
 
 ![](https://i.gyazo.com/046341a75d9b7428192c6189e5669cf1.png)
