@@ -77,4 +77,4 @@ Mecanicas:
 ##BUG
 ops! y este juego tenia un BUG cojonudisimo para aumentar el numero de vidas, de vez en cuando aparecian en el escenario unos carromatos con cañones que se podian destruir con TRES disparos, pues bien, si dejabas el carromato a medio destruir (solo dos disparos) no salian enemigos y te podias dedicar a disparar a la VEGETACION DEL FONDO para hacer saltar bonus de puntuacion de 20.000 puntos y arramplar unas cuantas vidas, eso si.. el “aguila de la muerte” iba a por ti DIRECTA Y sIN COMPASION
 
-![](https://gyazo.com/572eb881b23eac696f1019e7d94fcab4)
+![](https://i.gyazo.com/572eb881b23eac696f1019e7d94fcab4.png)
