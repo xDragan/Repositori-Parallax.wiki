@@ -1,3 +1,7 @@
 In the following screenshots taken directly from the game, we will analyze the User Interface.
 
 ![Level 1-1](https://gyazo.com/59fe27767e4aa17f4de9839bc2876e56.png)
+
+As we can see, there are various elements that helps the player understand what is happening around him. Starting with top-left corner we can observe the 1 player score followed up by the Top score. This score is the sum of the score of the first player and the second, if no one else, but the first player, is playing the TOP score will be the same as the 1st player score.
+
+On the bottom left of the screenshot we can see various elements. The dynamite sprite symbolizes the current amount of bombs left. Below that we will see our current health points, from a maximum of 2.
