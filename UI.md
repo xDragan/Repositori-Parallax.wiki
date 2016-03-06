@@ -15,3 +15,7 @@ Each time we beat a stage we will encounter this image which will informate us w
 ![Death](https://gyazo.com/1cf20f6c88c7927c8ade39ef8df9a59c.png)
 
 Whenever we die this message will appear on screen asking us if we wish to continue.
+
+![Death](https://gyazo.com/87812adb0053e2db4c5e430ad9bdf84c.png)
+
+If a second player joins this elements will appear on the right sight of the screen mirroring the user interface of the first player.
