@@ -1,4 +1,4 @@
-Welcome to the Repositori-Parallax wiki!
+Welcome to the Parallax Studios' Blood Bros' wiki!
 
 ###[Contents](https://github.com/xDragan/Repositori-Parallax/wiki/Contents)
 
