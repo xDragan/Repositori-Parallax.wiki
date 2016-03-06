@@ -160,6 +160,6 @@ Once again, we leave here a photo where it can be seen the planes where the enem
 
 
 
-##BUG
+##Bugs / Glitches
 
 there is a bug that appears in the second stage's boss, that if u hit twice the horse carts, the enemies will stop swap and u get +20000 points score.
