@@ -57,25 +57,25 @@ The player's characters are seen from behind. Some screens feature protective wa
 
 **Bonusses and powerups**
 
-Points     - Shooting buildings, big enemies, such as planes and blimps, and
+**Points**     - Shooting buildings, big enemies, such as planes and blimps, and
 the tincan will result in point-bonusses falling down. You can get 1000, 2000,
 5000, 7000, 10000 and 20000 points bonusses.
 
-Dynamite   - Shooting the orange hog, inocent people or the tincan you will get
+**Dynamite**   - Shooting the orange hog, inocent people or the tincan you will get
 you dynamite bonusses.
 
-Shotgun    - Shooting the grey hog and in some cases the tincan gives you
+**Shotgun**    - Shooting the grey hog and in some cases the tincan gives you
 shotgun bonusses. If you pick up several shotguns I think you keep it a bit
 longer, but I never timed it so I'm not sure. The shotgun is the most powerfull
 weapon but it's slower than the machinegun. This can be overcome by rapidly tapping the shoot button, instead of just holding it down.
 
-Machinegun - Shooting the pink hog or the little indian, and in some cases the
+**Machinegun** - Shooting the pink hog or the little indian, and in some cases the
 tincan, gives you machinegun bonusses. If you pick up several machineguns I
 think you get to keep it a bit longer, but I never timed it so I'm not sure.
 The machinegun is the fastest shooting weapon but it's a bit weaker than the
 shotgun.
 
-1-up       - Shooting the tin-can 8 consecutive times on the first try on
+**1-up**       - Shooting the tin-can 8 consecutive times on the first try on
 level 1-1 or 4-1 will give you a 1-up bonus. Also if you die, the game
 encourages you to insert another coin by spawning a 1-up bonus, usually along
 with a machinegun bonus. In 2-player-mode the other player could also pick up
