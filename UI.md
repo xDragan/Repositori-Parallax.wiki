@@ -19,3 +19,7 @@ Whenever we die this message will appear on screen asking us if we wish to conti
 ![Death](https://gyazo.com/87812adb0053e2db4c5e430ad9bdf84c.png)
 
 If a second player joins this elements will appear on the right sight of the screen mirroring the user interface of the first player.
+
+![Stage 2](https://gyazo.com/a95690d5f3754efdb1466a814920d943.png)
+
+If we beat all levels of one stage a similar screen to this one, depending of what stage we have just beaten, will show.
