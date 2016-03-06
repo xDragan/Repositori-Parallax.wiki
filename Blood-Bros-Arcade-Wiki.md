@@ -79,7 +79,7 @@ shotgun.
 level 1-1 or 4-1 will give you a 1-up bonus. Also if you die, the game
 encourages you to insert another coin by spawning a 1-up bonus, usually along
 with a machinegun bonus. In 2-player-mode the other player could also pick up
-(steal) these bonusses.
+these bonusses.
 
 
 **Analysis of First Stage levels**
