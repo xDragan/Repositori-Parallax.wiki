@@ -36,11 +36,6 @@ Bloodbros was launched in 1990 in platform arcade machine. A few years later his
 
 In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down "the most wanted outlaw in Dodge City," called Big Bad John. 
 
-
-**Gameplay**
-
-The player's characters are seen from behind. Some screens feature protective walls (which can get damaged and shattered by enemy fire). The players have limitless ammunition for their primary gun, but a limited number of sticks of dynamite, with which they must fend off enemy troops. An enemy gauge at the bottom of the screen depletes as foes are destroyed and certain structural features of the screen (usually the ones that collapse when destroyed, rather than simply shattering) are brought down. At the successful completion of a level by fully depleting the enemy gauge, all the remaining buildings onscreen collapse and the player progresses to the next stage, reprising the amusing "victory dance walk" into the horizon from Cabal. Boss fights, however, start from the beginning if a player dies.
-
 **Original Controls**
 
 One 8-way joystcik and three buttons for each player.
@@ -54,6 +49,38 @@ One 8-way joystcik and three buttons for each player.
 -Use button (C) for throwing dynamite
 
 ![](https://i.gyazo.com/046341a75d9b7428192c6189e5669cf1.png)
+
+
+**Gameplay**
+
+The player's characters are seen from behind. Some screens feature protective walls (which can get damaged and shattered by enemy fire). The players have limitless ammunition for their primary gun, but a limited number of sticks of dynamite, with which they must fend off enemy troops. An enemy gauge at the bottom of the screen depletes as foes are destroyed and certain structural features of the screen (usually the ones that collapse when destroyed, rather than simply shattering) are brought down. At the successful completion of a level by fully depleting the enemy gauge, all the remaining buildings onscreen collapse and the player progresses to the next stage, reprising the amusing "victory dance walk" into the horizon from Cabal. Boss fights, however, start from the beginning if a player dies.
+
+**Bonusses and powerups**
+
+Points     - Shooting buildings, big enemies, such as planes and blimps, and
+the tincan will result in point-bonusses falling down. You can get 1000, 2000,
+5000, 7000, 10000 and 20000 points bonusses.
+
+Dynamite   - Shooting the orange hog, inocent people or the tincan you will get
+you dynamite bonusses.
+
+Shotgun    - Shooting the grey hog and in some cases the tincan gives you
+shotgun bonusses. If you pick up several shotguns I think you keep it a bit
+longer, but I never timed it so I'm not sure. The shotgun is the most powerfull
+weapon but it's slower than the machinegun. This can be overcome by rapidly tapping the shoot button, instead of just holding it down.
+
+Machinegun - Shooting the pink hog or the little indian, and in some cases the
+tincan, gives you machinegun bonusses. If you pick up several machineguns I
+think you get to keep it a bit longer, but I never timed it so I'm not sure.
+The machinegun is the fastest shooting weapon but it's a bit weaker than the
+shotgun.
+
+1-up       - Shooting the tin-can 8 consecutive times on the first try on
+level 1-1 or 4-1 will give you a 1-up bonus. Also if you die, the game
+encourages you to insert another coin by spawning a 1-up bonus, usually along
+with a machinegun bonus. In 2-player-mode the other player could also pick up
+(steal) these bonusses.
+
 
 **Analysis of First Stage levels**
 
@@ -135,4 +162,3 @@ Once again, we leave here a photo where it can be seen the planes where the enem
 
 ##BUG
 ops! y este juego tenia un BUG cojonudisimo para aumentar el numero de vidas, de vez en cuando aparecian en el escenario unos carromatos con cañones que se podian destruir con TRES disparos, pues bien, si dejabas el carromato a medio destruir (solo dos disparos) no salian enemigos y te podias dedicar a disparar a la VEGETACION DEL FONDO para hacer saltar bonus de puntuacion de 20.000 puntos y arramplar unas cuantas vidas, eso si.. el “aguila de la muerte” iba a por ti DIRECTA Y sIN COMPASION
-
