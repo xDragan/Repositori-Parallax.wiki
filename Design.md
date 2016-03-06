@@ -1,5 +1,3 @@
-##Desing
-
 In Blood Bros, two blood brothers, a cowboy and an Indian, team-up to hunt down "the most wanted outlaw in Dodge City," called Big Bad John. 
 
 **Original Controls**
