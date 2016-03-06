@@ -1,9 +1,13 @@
 In the following screenshots taken directly from the game, we will analyze the User Interface.
 
-![Level 1-1](https://gyazo.com/59fe27767e4aa17f4de9839bc2876e56.png)
+![Stage 1-1](https://gyazo.com/59fe27767e4aa17f4de9839bc2876e56.png)
 
 As we can see, there are various elements that helps the player understand what is happening around him. Starting with top-left corner we can observe the 1 player score followed up by the Top score. This score is the sum of the score of the first player and the second, if no one else, but the first player, is playing the TOP score will be the same as the 1st player score.
 
 On the bottom left of the screenshot we can see various elements. The dynamite sprite symbolizes the current amount of bombs left. Below that we will see our current health points, from a maximum of 2. On the right of that we can see the amount of enemies left to complete the level.
 
 Right at the bottom of the image we can see our Credits left. Each time our HP gets to zero we die, we must spend a credit in order to continue. If we have no credits left it will be impossible to continue.
+
+![Stage 1-2](https://gyazo.com/0f44b3902ff38e066bec9c7c8d2e555a.png)
+
+Each time we beat a stage we will encounter this image which will informate us what stage we are going to face off.
