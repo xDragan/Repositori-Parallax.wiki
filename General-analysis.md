@@ -1,5 +1,3 @@
-# General analysis
-
 **History**
 
 Bloodbros was produced by Tad Corporation a Japanese company founded in 1988,
