@@ -11,3 +11,7 @@ Right at the bottom of the image we can see our Credits left. Each time our HP g
 ![Stage 1-2](https://gyazo.com/0f44b3902ff38e066bec9c7c8d2e555a.png)
 
 Each time we beat a stage we will encounter this image which will informate us what stage we are going to face off.
+
+![Death](https://gyazo.com/1cf20f6c88c7927c8ade39ef8df9a59c.png)
+
+Whenever we die this message will appear on screen asking us if we wish to continue.
