@@ -161,4 +161,5 @@ Once again, we leave here a photo where it can be seen the planes where the enem
 
 
 ##BUG
-ops! y este juego tenia un BUG cojonudisimo para aumentar el numero de vidas, de vez en cuando aparecian en el escenario unos carromatos con cañones que se podian destruir con TRES disparos, pues bien, si dejabas el carromato a medio destruir (solo dos disparos) no salian enemigos y te podias dedicar a disparar a la VEGETACION DEL FONDO para hacer saltar bonus de puntuacion de 20.000 puntos y arramplar unas cuantas vidas, eso si.. el “aguila de la muerte” iba a por ti DIRECTA Y sIN COMPASION
+
+there is a bug that appears in the second stage's boss, that if u hit twice the horse carts, the enemies will stop swap and u get +20000 points score.
